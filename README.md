@@ -2,6 +2,14 @@
 
 Mini Games Custom — built on the Mini Games **1.0.9** page, shipped as one HTML file, an Android APK and a Debian package.
 
+## Screenshots
+
+Both shots are the real page from this repository's latest release, opened at phone width.
+
+| Home | Achievements |
+|---|---|
+| ![Home screen](docs/screenshots/01-home.png) | ![Achievement panel](docs/screenshots/02-achievements.png) |
+
 ## What it is
 
 The same 13 lightweight browser mini games, plus a **custom game workshop**.
